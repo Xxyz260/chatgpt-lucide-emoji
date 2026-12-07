@@ -1,5 +1,4 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: lucide_emoji_mappings_v2.8.csv>index,codepoint,emoji,lucide_glyph,unicode_name,assigned_color_or_note
+index,codepoint,emoji,lucide_glyph,unicode_name,assigned_color_or_note
 0,U+00A9,©,copyright,copyright,
 1,U+203C,‼,alert-circle,double exclamation mark,#ef4444
 2,U+2049,⁉,alert-circle,exclamation question mark,#ef4444

@@ -60,6 +60,13 @@ The exact generated v2.11 WOFF2 is embedded in the userscript. Extract it with:
 python scripts/materialize_binary_assets.py --extract-output
 ```
 
+To run the same regression checks as CI without the source TTF, install the Python
+requirements above, extract the font as shown, and run:
+
+```sh
+python tests/validate_font.py dist/lucide_emoji_colorized_v2.11.woff2
+```
+
 Generated-font snapshot hashes:
 
 - TTF: `e47ddd0f482d261e624a2394f23f95a34cbdbc571ea2527c6f413a451992e4f8`

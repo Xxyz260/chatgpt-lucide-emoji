@@ -1,5 +1,4 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: lucide_emoji_horizontal_metrics_v2.11.csv>index,codepoint,emoji,lucide_glyph,old_advance,old_lsb,ink_width,new_advance,new_lsb,new_rsb
+index,codepoint,emoji,lucide_glyph,old_advance,old_lsb,ink_width,new_advance,new_lsb,new_rsb
 0,U+00A9,©,copyright,1000,0,922,1000,39,39
 1,U+203C,‼,alert-circle,1000,0,922,1000,39,39
 2,U+2049,⁉,alert-circle,1000,0,922,1000,39,39
