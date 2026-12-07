@@ -1,5 +1,4 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: lucide_emoji_removed_v2.8.csv>index,codepoint,emoji,previous_lucide_glyph,unicode_name,action
+index,codepoint,emoji,previous_lucide_glyph,unicode_name,action
 0,U+2614,☔,cloud-rain,umbrella with rain drops,Unmapped; use system emoji
 1,U+2618,☘,leaf,shamrock,Unmapped; use system emoji
 2,U+2626,☦,cross,orthodox cross,Unmapped; use system emoji

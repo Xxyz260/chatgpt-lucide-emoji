@@ -1,3 +1,4 @@
+import argparse
 from pathlib import Path
 import csv
 from fontTools.ttLib import TTFont
@@ -8,7 +9,11 @@ USERSCRIPT = ROOT / "userscript/chatgpt_lucide_emoji_font_v2.11.user.js"
 MAPPING = ROOT / "data/lucide_emoji_mappings_v2.11.csv"
 METRICS = ROOT / "data/lucide_emoji_horizontal_metrics_v2.11.csv"
 
-font = TTFont(TTF)
+parser = argparse.ArgumentParser(description="Validate the built TTF or the userscript’s extracted WOFF2.")
+parser.add_argument("font", type=Path, nargs="?", default=TTF)
+args = parser.parse_args()
+
+font = TTFont(args.font)
 rows = list(csv.DictReader(MAPPING.open(encoding="utf-8")))
 assert len(rows) == 522, len(rows)
 
